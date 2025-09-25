@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+*.pyc
+__pycache__/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Env files
+.env
+
+# Alembic cache
+alembic/versions/__pycache__/
